@@ -1,0 +1,22 @@
+# Java and Maven
+target/
+*.class
+*.log
+
+# Node.js and React
+node_modules/
+dist/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# Operating system files
+.DS_Store
+Thumbs.db
